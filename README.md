@@ -11,55 +11,7 @@ A secure, QR-based web application to register missing children, generate wristb
 | 📝 **Child Registration** | Register child details (name, age, gender, parent, contacts, address, photo) |
 | 🏷️ **QR Wristband** | Auto-generates a unique QR code and printable wristband/pendant on registration |
 | 🔎 **Complaint Filing** | Scan or enter the QR ID to view child details and file a located/found report |
-| 🔐 **Admin Panel** | Password-protected panel showing all registrations and complaints with search |
 | 💾 **JSON Storage** | All data stored in local JSON files — easy to inspect and back up |
-
----
-
-## 🚀 Deploy on Streamlit Cloud (Free)
-
-### Step 1 — Push to GitHub
-```bash
-git init
-git add .
-git commit -m "Initial commit"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/missing-child-registry.git
-git push -u origin main
-```
-
-### Step 2 — Deploy
-1. Go to [share.streamlit.io](https://share.streamlit.io)
-2. Click **New app**
-3. Select your GitHub repo
-4. Set **Main file path** → `app.py`
-5. Click **Deploy**
-
----
-
-## 🖥️ Run Locally
-
-```bash
-# 1. Install system dependency (Linux/Ubuntu)
-sudo apt-get install libzbar0
-
-# 2. Install Python packages
-pip install -r requirements.txt
-
-# 3. Run the app
-streamlit run app.py
-```
-
----
-
-## 🔐 Admin Password
-
-Default password: **`admin123`**
-
-> ⚠️ Change this before deploying! Open `app.py` and update line:
-> ```python
-> ADMIN_PASSWORD = "admin123"   # ← change this
-> ```
 
 ---
 
@@ -97,16 +49,6 @@ missing-child-registry/
 4. Fill in your contact info, location, and notes
 5. Click **Submit Complaint Report**
 
-### Admin Panel
-1. Click **🔐 Admin** (top-right corner)
-2. Enter the admin password
-3. View all registrations, complaints, stats, and download QR codes
-
----
-
-## 🛡️ Privacy Note
-
-All data is stored locally in the `data/` folder. No data is sent to any third-party server.
 
 ---
 
